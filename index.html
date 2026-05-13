@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+  <head>
+    <title>Title</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS v5.3.8 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+
+  <body>
+    <header>
+      <!-- place navbar here -->
+    </header>
+    <main>
+      <div class="container">
+        <p>Nhập chuỗi của bạn</p>
+        <input type="number" id="inputArr" />
+        <button id="btnAdd" class="btn btn-primary">Thêm</button>
+        <p>Mảng: <span class="text-success fw-bold" id="showArr"></span></p>
+      </div>
+      <div class="container border-top py-3 border-black">
+        <p>B1: Tìm Tổng Số Dương</p>
+        <button id="btnSum" class="btn btn-primary">Tính Tổng</button>
+        <p>Kết Quả :<span class="text-success fw-bold" id="sum"></span></p>
+      </div>
+      <div class="container border-top py-3 border-black">
+        <p>B2: Đếm Số Dương</p>
+        <button id="btnDemSoDuong" class="btn btn-primary">Đếm</button>
+        <p>Kết Quả :<span class="text-success fw-bold" id="soDuong"></span></p>
+      </div>
+      <div class="container border-top py-3 border-black">
+        <p>B3: Tìm Số Nhỏ Nhất</p>
+        <button id="btnSoNhoNhat" class="btn btn-primary">Tìm</button>
+        <p>
+          Kết Quả :<span class="text-success fw-bold" id="soNhoNhat"></span>
+        </p>
+      </div>
+      <div class="container border-top py-3 border-black">
+        <p>B4: Tìm Số Dương Nhỏ Nhất</p>
+        <button id="btnSoDuongNhoNhat" class="btn btn-primary">Tìm</button>
+        <p>
+          Kết Quả :<span
+            class="text-success fw-bold"
+            id="soDuongNhoNhat"
+          ></span>
+        </p>
+      </div>
+      <div class="container border-top py-3 border-black">
+        <p>B5: Tìm Số Chẵn Cuối Cùng</p>
+        <button id="btnSoChanCuoi" class="btn btn-primary">Tìm</button>
+        <p>
+          Kết Quả :<span class="text-success fw-bold" id="soChanCuoi"></span>
+        </p>
+      </div>
+      <div class="container border-top py-3 border-black">
+        <p>B6: Đổi chỗ 2 số</p>
+        <input type="number" id="viTri1" placeholder="Vị trí 1" />
+        <input type="number" id="viTri2" placeholder="Vị trí 2" />
+        <button id="btnDoiCho" class="btn btn-primary">Đổi Chỗ</button>
+        <p>Mảng: <span class="text-success fw-bold" id="arrDoiCho"></span></p>
+      </div>
+      <div class="container border-top py-3 border-black">
+        <p>B7: Sắp Xếp Mảng Theo Thứ Tự Tăng Dần</p>
+        <button id="btnSapXep" class="btn btn-primary">Sắp Xếp</button>
+        <p>
+          Kết Quả :<span class="text-success fw-bold" id="sapXepMang"></span>
+        </p>
+      </div>
+      <div class="container border-top py-3 border-black">
+        <p>B8: Tìm Số Nguyên Tố Đầu Tiên</p>
+        <button id="btnSoNguyenTo" class="btn btn-primary">
+          Tìm Số Nguyên Tố
+        </button>
+        <p>
+          Kết Quả :<span class="text-success fw-bold" id="soNguyenTo"></span>
+        </p>
+      </div>
+      <div class="container border-top py-3 border-black">
+        <p>B9: Nhập Mảng, Tìm Số Nguyên</p>
+        <p>Nhập chuỗi của bạn</p>
+        <input type="number" id="inputArr2" />
+        <button id="btnAdd2" class="btn btn-primary">Thêm</button>
+        <p>Mảng: <span class="text-success fw-bold" id="showArr2"></span></p>
+        <button id="btnSoNguyen" class="btn btn-primary">Tìm Số Nguyên</button>
+        <p>Kết Quả :<span class="text-success fw-bold" id="soNguyen"></span></p>
+      </div>
+      <div class="container border-top py-3 border-black">
+        <p>B10: So Sánh Lượng Số Âm và Số Dương (mảng 1)</p>
+        <button id="btnSoSanh" class="btn btn-primary">So Sánh Mảng 1</button>
+        <button id="btnSoSanh2" class="btn btn-primary">So Sánh Mảng 2</button>
+        <p>
+          Kết Quả Mảng 1 :<span class="text-success fw-bold" id="soSanh"></span>
+        </p>
+        <p>
+          Kết Quả Mảng 2 :<span
+            class="text-success fw-bold"
+            id="soSanh2"
+          ></span>
+        </p>
+      </div>
+    </main>
+    <footer>
+      <!-- place footer here -->
+    </footer>
+    <!-- Bootstrap JavaScript Bundle (includes Popper) -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./main.js"></script>
+  </body>
+</html>
